@@ -20,12 +20,12 @@
   <a href="https://github.com/open-img-cloud/arch-linux/issues">Report an issue</a>
 </p>
 
-Arch Linux cloud image (qcow2) for **OpenStack** and **Proxmox**: the official Arch Linux
-`cloudimg` image built by [arch-boxes](https://gitlab.archlinux.org/archlinux/arch-boxes),
-verified, made ready for both clouds with the same rules as every
-[openimages.cloud](https://openimages.cloud) image, signed with Sigstore cosign and boot-tested
-on a real OpenStack before it is published. Arch Linux is a rolling release: an image is a
-snapshot of the repositories on its build date, so run `pacman -Syu` after the first boot.
+Arch Linux cloud image (qcow2) for **OpenStack** and **Proxmox**: the official Arch Linux `cloudimg`
+image built by [arch-boxes](https://gitlab.archlinux.org/archlinux/arch-boxes), verified, made ready
+for both clouds with the same rules as every [openimages.cloud](https://openimages.cloud) image,
+signed with Sigstore cosign and boot-tested on a real OpenStack before it becomes the `latest/`
+version. Arch Linux is a rolling release: an image is a snapshot of the repositories on its build
+date, so run `pacman -Syu` after the first boot.
 
 ## At a glance
 
